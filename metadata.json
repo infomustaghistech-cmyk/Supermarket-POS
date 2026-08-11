@@ -1,0 +1,6 @@
+{
+  "name": "ApexPOS Retail SaaS Platform",
+  "description": "White-label multi-tenant POS & Retail Management System featuring Head Office Admin Analytics and Touch-Screen Cashier POS Till.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
